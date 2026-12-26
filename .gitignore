@@ -1,0 +1,6 @@
+assets/*
+!assets/.keep
+renders/
+*.psd
+*.png
+.DS_Store
